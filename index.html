@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haven Parental Control — Family Setup & Download Portal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Background Glow -->
+  <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
+    <div class="absolute -top-40 -left-40 w-96 h-96 bg-indigo-500/20 rounded-full blur-3xl"></div>
+    <div class="absolute top-1/3 -right-40 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-40 left-1/3 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl"></div>
+  </div>
+
+  <header class="max-w-4xl mx-auto px-4 pt-12 pb-6 text-center">
+    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-950/80 border border-indigo-700/50 text-indigo-300 text-xs font-semibold mb-4">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      Family Circle Cloud Active
+    </div>
+    <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-3">
+      Haven Parental Control
+    </h1>
+    <p class="text-slate-400 text-base sm:text-lg max-w-xl mx-auto">
+      Install the parent controller or connect your children's and nephews' devices in under 2 minutes.
+    </p>
+
+    <!-- Family Invite Code Banner -->
+    <div class="mt-8 max-w-md mx-auto p-4 rounded-2xl bg-gradient-to-r from-slate-800 to-slate-800/80 border border-slate-700 shadow-xl">
+      <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1">Your Family Invite Code</p>
+      <div class="flex items-center justify-center gap-3">
+        <span id="inviteCode" class="text-3xl sm:text-4xl font-mono font-black text-emerald-400 tracking-widest">5EWG9Y</span>
+        <button onclick="copyCode()" class="px-3 py-1.5 bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-semibold rounded-lg transition-all active:scale-95 flex items-center gap-1.5">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          <span id="copyBtnText">Copy</span>
+        </button>
+      </div>
+      <p class="text-[11px] text-slate-400 mt-1">Needed when linking co-parent phones and child tablets.</p>
+    </div>
+  </header>
+
+  <!-- Main Action Cards -->
+  <main class="max-w-4xl mx-auto px-4 py-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- 1. PARENT APP CARD (Wife / Co-Parent) -->
+      <div class="rounded-3xl bg-slate-800/90 border border-indigo-500/30 p-6 sm:p-8 flex flex-col justify-between shadow-2xl relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-indigo-500/10 rounded-full blur-2xl pointer-events-none"></div>
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 rounded-full text-xs font-bold uppercase tracking-wide">
+              For Parents & Co-Parents
+            </span>
+            <span class="text-xs text-slate-400">v1.2.1 • Android 8+</span>
+          </div>
+          <h2 class="text-2xl font-bold text-white mb-2">Haven Parent App</h2>
+          <p class="text-slate-400 text-sm mb-6">
+            For Mom's, Dad's, or Co-Parent's phone. Control screen time, lock devices instantly, set bedtimes, track location, and approve bonus time.
+          </p>
+
+          <a href="https://github.com/mynameisameed/haven-releases/releases/download/parent-v4/haven-parent.apk"
+             class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold shadow-lg shadow-indigo-600/30 transition-all active:scale-[0.98]">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            Download Parent APK
+          </a>
+
+          <!-- Step-by-Step Guide for Wife/Co-Parent -->
+          <div class="mt-6 pt-6 border-t border-slate-700/60">
+            <h3 class="text-xs font-bold text-slate-300 uppercase tracking-wider mb-3">Quick Setup (Mom / Wife / Co-Parent)</h3>
+            <ol class="space-y-2.5 text-xs text-slate-400">
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-indigo-900/80 text-indigo-300 font-bold flex items-center justify-center shrink-0 border border-indigo-700/60 text-[11px]">1</span>
+                <span>Tap <strong>Download Parent APK</strong> above and open to install on your phone.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-indigo-900/80 text-indigo-300 font-bold flex items-center justify-center shrink-0 border border-indigo-700/60 text-[11px]">2</span>
+                <span>Open Haven $\rightarrow$ select <strong>Co-Parent</strong> $\rightarrow$ sign in with your Google account or email.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-indigo-900/80 text-indigo-300 font-bold flex items-center justify-center shrink-0 border border-indigo-700/60 text-[11px]">3</span>
+                <span>Enter family invite code <strong class="text-emerald-400 font-mono">5EWG9Y</strong>. You're done!</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. CHILD APP CARD (Kids / Nephews) -->
+      <div class="rounded-3xl bg-slate-800/90 border border-emerald-500/30 p-6 sm:p-8 flex flex-col justify-between shadow-2xl relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-500/10 rounded-full blur-2xl pointer-events-none"></div>
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 rounded-full text-xs font-bold uppercase tracking-wide">
+              For Kids & Nephews
+            </span>
+            <span class="text-xs text-slate-400">v1.0.0 • Tablets & Phones</span>
+          </div>
+          <h2 class="text-2xl font-bold text-white mb-2">Haven Child App</h2>
+          <p class="text-slate-400 text-sm mb-6">
+            For tablets and children's devices. Distraction-free launcher, tamper-proof limits, task rewards, and real-time protection.
+          </p>
+
+          <a href="https://github.com/mynameisameed/haven-releases/releases/download/child-v1/haven-child.apk"
+             class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold shadow-lg shadow-emerald-600/30 transition-all active:scale-[0.98]">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            Download Child APK
+          </a>
+
+          <!-- Step-by-Step Guide for Kids/Nephews -->
+          <div class="mt-6 pt-6 border-t border-slate-700/60">
+            <h3 class="text-xs font-bold text-slate-300 uppercase tracking-wider mb-3">Quick Setup (Kid's Tablet / Nephews)</h3>
+            <ol class="space-y-2.5 text-xs text-slate-400">
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-emerald-900/80 text-emerald-300 font-bold flex items-center justify-center shrink-0 border border-emerald-700/60 text-[11px]">1</span>
+                <span>Download and install the APK on the child's tablet or phone.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-emerald-900/80 text-emerald-300 font-bold flex items-center justify-center shrink-0 border border-emerald-700/60 text-[11px]">2</span>
+                <span>Complete the initial profile, grant permissions, and set a local 4-digit Parent PIN.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-emerald-900/80 text-emerald-300 font-bold flex items-center justify-center shrink-0 border border-emerald-700/60 text-[11px]">3</span>
+                <span>On the <strong>Link Account</strong> screen, enter code <strong class="text-emerald-400 font-mono">5EWG9Y</strong> and any dummy email (e.g. <code>nephew@haven.app</code>). Done!</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Frequently Asked Questions -->
+    <div class="mt-12 rounded-3xl bg-slate-800/60 border border-slate-700/60 p-6 sm:p-8">
+      <h3 class="text-xl font-bold text-white mb-6 text-center">Frequently Asked Questions</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+        <div class="bg-slate-900/50 p-4 rounded-2xl border border-slate-800">
+          <p class="font-semibold text-indigo-300 mb-1">Can both parents control the tablet at the same time?</p>
+          <p class="text-slate-400 text-xs">Yes! Both the primary parent and co-parent have identical real-time control, live location access, and emergency SOS alerts.</p>
+        </div>
+        <div class="bg-slate-900/50 p-4 rounded-2xl border border-slate-800">
+          <p class="font-semibold text-emerald-300 mb-1">Do kids need a real email address?</p>
+          <p class="text-slate-400 text-xs">No! You can use dummy addresses like <code>child@haven.app</code> or <code>nephew@haven.app</code> with any password. No verification email is required.</p>
+        </div>
+        <div class="bg-slate-900/50 p-4 rounded-2xl border border-slate-800">
+          <p class="font-semibold text-slate-300 mb-1">How do future updates work?</p>
+          <p class="text-slate-400 text-xs">Completely automatic! Whenever a new update is released, the parent app prompts you inside the app to install it in one tap, and child devices update automatically over the air.</p>
+        </div>
+        <div class="bg-slate-900/50 p-4 rounded-2xl border border-slate-800">
+          <p class="font-semibold text-slate-300 mb-1">What is the 4-digit PIN vs 6-letter code?</p>
+          <p class="text-slate-400 text-xs">The 4-digit PIN is set by the parent on the child device to lock local settings. The 6-letter code (<span class="font-mono text-emerald-400">5EWG9Y</span>) connects the device to your family cloud.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center py-8 text-xs text-slate-500">
+    Haven Parental Controls • Private Family Circle
+  </footer>
+
+  <script>
+    function copyCode() {
+      const code = document.getElementById('inviteCode').innerText;
+      navigator.clipboard.writeText(code).then(() => {
+        const btn = document.getElementById('copyBtnText');
+        btn.innerText = 'Copied!';
+        setTimeout(() => { btn.innerText = 'Copy'; }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
